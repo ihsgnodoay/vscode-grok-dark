@@ -41,7 +41,7 @@ jobs:
             echo "skip=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          NEW_VERSION=$(node -e "const fs=require('fs');const p=JSON.parse(fs.readFileSync('package.json','utf8'));const [a,b,c]=p.version.split('.').map(Number);p.version=\`\${a}.\${b}.\${c+1}\`;fs.writeFileSync('package.json',JSON.stringify(p,null,2)+'\n');console.log(p.version)")
+          NEW_VERSION=$(node -e "const fs=require('fs');const p=JSON.parse(fs.readFileSync('package.json','utf8'));const [a,b,c]=p.version.split('.').map(Number);p.version=\`\${a}.\${b}.\${c+1}\`;fs.writeFileSync('package.json',JSON.stringify(p,null,'\t')+'\n');console.log(p.version)")
           echo "version=$NEW_VERSION" >> "$GITHUB_OUTPUT"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
