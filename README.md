@@ -1,4 +1,5 @@
 <div align="center">
+<img width="2560" height="1380" alt="image" src="https://github.com/user-attachments/assets/33b2b9ae-e045-4441-a2a0-a2429288f6d8" />
 
 <img src="icon.png" alt="vscode-grok-dark" width="96" height="96">
 
