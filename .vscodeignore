@@ -1,0 +1,6 @@
+.vscodeignore
+.gitignore
+scripts/**
+images/**
+CHANGELOG.md
+**/*.vsix

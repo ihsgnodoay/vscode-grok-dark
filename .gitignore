@@ -1,0 +1,4 @@
+scripts/.edge-profile/**
+scripts/.*.html
+*.vsix
+node_modules/
