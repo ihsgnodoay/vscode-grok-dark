@@ -1,5 +1,9 @@
 # Change Log
 
+## 1.0.3
+
+- README 预览图改用原生分辨率裁图，市场页面不再因缩放而模糊。
+
 ## 1.0.2
 
 - 通过 Trusted Publishing (OIDC) 自动发布；新增 GitHub Actions 工作流。

@@ -9,7 +9,9 @@
 
 </div>
 
-<img width="1812" height="1138" alt="image" src="https://github.com/user-attachments/assets/e6bfbd0b-6a44-45a7-a48e-6dc314ed13c6" />
+[![vscode-grok-dark 编辑器预览（点击看完整截图）](images/preview-marketplace.png)](https://github.com/user-attachments/assets/e6bfbd0b-6a44-45a7-a48e-6dc314ed13c6)
+
+[点击查看完整分辨率截图](https://github.com/user-attachments/assets/e6bfbd0b-6a44-45a7-a48e-6dc314ed13c6)
 
 `vscode-grok-dark` ：**界面保持 VS Code 自带的 2026 Dark，只把代码窗口里的字体颜色换成 Grok Build Dark 的配色。**
 
