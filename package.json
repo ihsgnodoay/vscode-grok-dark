@@ -1,43 +1,43 @@
 {
-	"name": "vscode-grok-dark",
-	"displayName": "vscode-grok-dark",
-	"description": "2026 Dark 的界面 + Grok Build Dark 的代码配色：只换代码窗口的字体颜色，其余保持 2026 Dark。The workbench of VS Code 2026 Dark with the editor syntax colors of Grok Build Dark.",
-	"version": "1.0.4",
-	"publisher": "shiyd",
-	"license": "MIT",
-	"icon": "icon.png",
-	"engines": {
-		"vscode": "^1.60.0"
-	},
-	"categories": [
-		"Themes"
-	],
-	"keywords": [
-		"theme",
-		"dark",
-		"grok",
-		"cursor",
-		"2026 dark",
-		"minimal",
-		"color-theme",
-		"__web_extension"
-	],
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/ihsgnodoay/vscode-grok-dark.git"
-	},
-	"bugs": {
-		"url": "https://github.com/ihsgnodoay/vscode-grok-dark/issues"
-	},
-	"homepage": "https://github.com/ihsgnodoay/vscode-grok-dark#readme",
-	"contributes": {
-		"themes": [
-			{
-				"id": "vscode-grok-dark",
-				"label": "vscode-grok-dark",
-				"uiTheme": "vs-dark",
-				"path": "./themes/vscode-grok-dark-color-theme.json"
-			}
-		]
-	}
+  "name": "vscode-grok-dark",
+  "displayName": "vscode-grok-dark",
+  "description": "2026 Dark 的界面 + Grok Build Dark 的代码配色：只换代码窗口的字体颜色，其余保持 2026 Dark。The workbench of VS Code 2026 Dark with the editor syntax colors of Grok Build Dark.",
+  "version": "1.0.5",
+  "publisher": "shiyd",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "grok",
+    "cursor",
+    "2026 dark",
+    "minimal",
+    "color-theme",
+    "__web_extension"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ihsgnodoay/vscode-grok-dark.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ihsgnodoay/vscode-grok-dark/issues"
+  },
+  "homepage": "https://github.com/ihsgnodoay/vscode-grok-dark#readme",
+  "contributes": {
+    "themes": [
+      {
+        "id": "vscode-grok-dark",
+        "label": "vscode-grok-dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vscode-grok-dark-color-theme.json"
+      }
+    ]
+  }
 }
