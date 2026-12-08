@@ -39,6 +39,73 @@ code --install-extension shiyd.vscode-grok-dark
 
 本主题与 Microsoft、Anysphere（Cursor）及 xAI 没有关联。产品名称仅用于说明配色来源。
 
+## 发布说明 / Release workflow
+
+本仓库配置了自动发版工作流：推送到 `main` 分支后，机器人会自动把 `package.json` 的版本号加一并发布到 VS Marketplace 和 Open VSX。详见 `.github/workflows/publish.yml`。
+
+### 正常发版
+
+修改代码或文档后，正常提交并推送即可：
+
+```bash
+git add -A
+git commit -m "update theme"
+git push origin main
+```
+
+机器人会自动完成：
+
+1. 把 `package.json` 版本号的 patch 位加一，例如 `1.0.4` → `1.0.5`；
+2. 以 `github-actions[bot]` 身份提交版本号改动，打上 `v1.0.5` 标签并推送；
+3. 发布到 VS Marketplace 和 Open VSX。
+
+不需要手动改版本号，也不需要手动打标签。
+
+### 只改文档、不想发版
+
+在**最新一次提交**的信息里带上 `[skip release]`：
+
+```bash
+git add README.md
+git commit -m "docs: 修正文档错别字 [skip release]"
+git push origin main
+```
+
+工作流仍会运行，但会跳过升版本号、打标签和发布。
+
+注意工作流只检查最新一次提交（git log -1），所以标记必须放在最上面的那条提交里：
+
+```bash
+# 正确：最新提交带标记
+git commit -m "docs: 更新说明 [skip release]"
+
+# 错误：标记在旧提交里，最新提交没带，照样会发版
+git commit -m "docs: 更新说明"
+git commit -m "docs: 再改一句"
+```
+
+如果提交还没推送，可以 amend：
+
+```bash
+git commit --amend -m "docs: 更新说明 [skip release]"
+git push origin main
+```
+
+如果已经推送，就再加一条空提交：
+
+```bash
+git commit --allow-empty -m "chore: 不发版 [skip release]"
+git push origin main
+```
+
+`[skip release]` 的格式必须原样书写，大小写和空格都不能改。
+
+### 查看发布状态
+
+- GitHub Actions：https://github.com/ihsgnodoay/vscode-grok-dark/actions
+- VS Marketplace：https://marketplace.visualstudio.com/items?itemName=shiyd.vscode-grok-dark
+- Open VSX：https://open-vsx.org/extension/shiyd/vscode-grok-dark
+
 ## License
 
 [MIT](LICENSE)
