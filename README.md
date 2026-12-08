@@ -9,7 +9,7 @@
 
 </div>
 
-[![vscode-grok-dark 编辑器预览（点击看完整截图）](images/preview-marketplace.png)](https://github.com/user-attachments/assets/e6bfbd0b-6a44-45a7-a48e-6dc314ed13c6)
+[![vscode-grok-dark 完整界面预览（点击看原图）](images/preview-marketplace.png)](https://github.com/user-attachments/assets/e6bfbd0b-6a44-45a7-a48e-6dc314ed13c6)
 
 [点击查看完整分辨率截图](https://github.com/user-attachments/assets/e6bfbd0b-6a44-45a7-a48e-6dc314ed13c6)
 
