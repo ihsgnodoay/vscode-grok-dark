@@ -2,7 +2,7 @@
 	"name": "vscode-grok-dark",
 	"displayName": "vscode-grok-dark",
 	"description": "2026 Dark 的界面 + Grok Build Dark 的代码配色：只换代码窗口的字体颜色，其余保持 2026 Dark。The workbench of VS Code 2026 Dark with the editor syntax colors of Grok Build Dark.",
-	"version": "1.0.8",
+	"version": "1.0.9",
 	"publisher": "shiyd",
 	"license": "MIT",
 	"icon": "icon.png",
