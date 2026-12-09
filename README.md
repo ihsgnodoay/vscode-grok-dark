@@ -22,6 +22,17 @@
 - **括号配对着色**：六种深浅的蓝粉色，嵌套再深也不迷路。
 - **斜体参数与注释**：函数参数、注释使用斜体，一眼就能和变量区分开。
 
+### 包含的 4 套主题 / Included themes
+
+| 主题 / Theme | 说明 / Description |
+| --- | --- |
+| `vscode-grok-dark` | 2026 Dark 界面 + Grok Build Dark 代码配色 |
+| `vscode-grok-dark-classic` | 2026 Dark 界面 + Grok Build Dark Classic 代码配色 |
+| `cursor-dark-color-theme` | 原版 Cursor Dark 主题（完整界面 + 代码配色） |
+| `cursor-dark-classic-color-theme` | 原版 Cursor Dark Classic 主题（完整界面 + 代码配色） |
+
+后两套是原始主题文件，不基于 2026 Dark 修改。
+
 ## 安装
 
 1. 打开扩展面板（`Ctrl+Shift+X`）。

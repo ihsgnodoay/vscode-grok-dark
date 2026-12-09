@@ -43,6 +43,18 @@
 				"label": "vscode-grok-dark-classic",
 				"uiTheme": "vs-dark",
 				"path": "./themes/vscode-grok-dark-classic-color-theme.json"
+			},
+			{
+				"id": "cursor-dark-color-theme",
+				"label": "cursor-dark-color-theme",
+				"uiTheme": "vs-dark",
+				"path": "./themes/cursor-dark-color-theme.json"
+			},
+			{
+				"id": "cursor-dark-classic-color-theme",
+				"label": "cursor-dark-classic-color-theme",
+				"uiTheme": "vs-dark",
+				"path": "./themes/cursor-dark-classic-color-theme.json"
 			}
 		]
 	}
