@@ -114,6 +114,7 @@ git push origin main
 ### 查看发布状态
 
 - GitHub Actions：https://github.com/ihsgnodoay/vscode-grok-dark/actions
+- GitHub Releases：https://github.com/ihsgnodoay/vscode-grok-dark/releases
 - VS Marketplace：https://marketplace.visualstudio.com/items?itemName=shiyd.vscode-grok-dark
 - Open VSX：https://open-vsx.org/extension/shiyd/vscode-grok-dark
 

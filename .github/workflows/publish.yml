@@ -1,4 +1,4 @@
-name: Auto release to VS Marketplace and Open VSX
+name: Auto release to VS Marketplace, Open VSX and GitHub Releases
 
 on:
   push:
