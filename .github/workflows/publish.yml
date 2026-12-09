@@ -4,8 +4,6 @@ on:
   push:
     branches:
       - main
-    tags:
-      - "v*.*.*"
   workflow_dispatch:
     inputs:
       bump:
@@ -51,6 +49,12 @@ jobs:
           git push origin HEAD:main
           git push origin "v$NEW_VERSION"
 
+      - name: Package VSIX
+        if: steps.bump.outputs.skip != 'true'
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          npx --yes @vscode/vsce package --out "vscode-grok-dark-$VERSION.vsix"
+
       - name: Publish to VS Marketplace (Trusted Publishing, no PAT)
         if: steps.bump.outputs.skip != 'true'
         run: npx --yes @vscode/vsce publish --oidc --no-git-tag-version --skip-duplicate
@@ -58,9 +62,22 @@ jobs:
       - name: Publish to Open VSX
         if: steps.bump.outputs.skip != 'true' && env.OVSX_PAT != ''
         run: |
-          npx --yes @vscode/vsce package --out extension.vsix
-          npx --yes ovsx publish extension.vsix -p "$OVSX_PAT" --skip-duplicate
+          VERSION=$(node -p "require('./package.json').version")
+          npx --yes ovsx publish "vscode-grok-dark-$VERSION.vsix" -p "$OVSX_PAT" --skip-duplicate
 
       - name: Open VSX skipped
-        if: env.OVSX_PAT == ''
+        if: steps.bump.outputs.skip != 'true' && env.OVSX_PAT == ''
         run: echo "::warning::OVSX_PAT secret is not set, skipping Open VSX publish"
+
+      - name: Publish GitHub Release
+        if: steps.bump.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          ASSET="vscode-grok-dark-$VERSION.vsix"
+          if gh release view "v$VERSION" >/dev/null 2>&1; then
+            gh release upload "v$VERSION" "$ASSET" --clobber
+          else
+            gh release create "v$VERSION" "$ASSET" --title "v$VERSION" --generate-notes
+          fi
