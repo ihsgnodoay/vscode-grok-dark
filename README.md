@@ -33,6 +33,16 @@
 
 后两套是原始主题文件，不基于 2026 Dark 修改。
 
+### Starship 终端风格
+
+所有主题都内置了与截图一致的终端 ANSI 调色板：
+
+- 青色 `#29B8DB`、洋红 `#D670D6`、绿色 `#23D18B`、黄色 `#F5F543`
+- 背景：混合主题为 `#191A1B`，原版 Cursor 主题为 `#141414`
+- 字体默认使用 `JetBrainsMono Nerd Font`，字号 16
+
+提示符由 Starship 生成。扩展附带了一份 [starship.toml](starship.toml)，可复制到 `%USERPROFILE%\.config\starship.toml`，或把 shell 配置里的 `STARSHIP_CONFIG` 指向该文件。配置使用 `❯`、`●`、`` 等 Nerd Font 字形，需要安装 JetBrainsMono Nerd Font。
+
 ## 安装
 
 1. 打开扩展面板（`Ctrl+Shift+X`）。

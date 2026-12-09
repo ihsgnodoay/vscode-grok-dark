@@ -56,6 +56,12 @@
 				"uiTheme": "vs-dark",
 				"path": "./themes/cursor-dark-classic-color-theme.json"
 			}
-		]
+		],
+		"configurationDefaults": {
+			"terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
+			"terminal.integrated.fontSize": 16,
+			"terminal.integrated.drawBoldTextInBrightColors": false,
+			"terminal.integrated.minimumContrastRatio": 1
+		}
 	}
 }
